@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>12d.html</title>
+        
+    </head>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            background-color: blue;
+            padding: 10px;
+            justify-content: space-between;
+        }
+        .home {
+            background-color: lightblue;
+            color: white;
+            font-weight: bold;
+            padding-top: 5px;
+            margin-right: 10px;
+        }
+        .searchbox {
+            flex: 1;
+        }
+        .search-input {
+            width: 100%;
+            padding: 5px;
+            border-radius: 20px;
+            border: none;
+        }
+        .download {
+            background-color: lightblue;
+            color: white;
+            font-weight: bold;
+            padding-top: 5px;
+            margin-left: 40px;
+        }
+    </style>
+    <body>
+        <div class="container">
+        <div class="home">Home</div>
+        <div class="searchbox">
+            <input class="search-input" type="text" placeholder="Search">
+        </div>
+        <div class="download"> Download</div>
+</div>
+    </body>
+</html>

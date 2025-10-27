@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Sign up form</title>
+        <style>
+            .firstname{
+                font-size: 16px;
+                width: 150px;
+                border-radius: 10px;
+                border-color: gray;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 10px;
+            }
+            .lastname{
+                font-size: 16px;
+                width: 150px;
+                border-radius: 10px;
+                border-color: gray;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 10px;
+            }
+            .email{
+                display: block;
+                margin-top: 10px;
+                width: 320px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 10px;
+                font-size: 16px;
+                border-radius: 10px;
+            }
+            .signup-button{
+                margin-top: 15px;
+                width: 335px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                font-size: 16px;
+                border-radius: 10px;
+                background-color: blue;
+                color: white;
+                border: none;
+                transition: opacity 0.15s;
+            }
+            .signup-button:hover{
+                background-color: darkblue;
+                cursor: pointer;
+                opacity: 0.8;
+            }
+            .signup-button:active{
+                background-color: navy;
+                opacity: 1;
+            }
+        </style>
+    </head>
+    <body>
+        <input class="firstname" type="text" placeholder="First Name">
+        <input class="lastname" type="text" placeholder="Last Name">
+        <input class="email" type="text" placeholder="Email">
+        <button class="signup-button" type="button">Sign Up</button>
+    </body>
+</html>
